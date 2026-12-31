@@ -1,0 +1,6 @@
+{
+  "name": "vorlesen",
+  "version": "0.1.0",
+  "description": "Liest Antworten lokal vor (Piper) und zeigt ein Bedienfeld mit Schaltern",
+  "types": "./types/index.d.ts"
+}
